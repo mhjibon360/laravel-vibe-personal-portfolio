@@ -6,6 +6,7 @@ use App\Models\UserMessage;
 use Illuminate\Support\Facades;
 use Illuminate\Support\ServiceProvider;
 use Illuminate\View\View;
+use Illuminate\Support\Facades\URL;
 
 class AppServiceProvider extends ServiceProvider
 {
@@ -34,5 +35,6 @@ class AppServiceProvider extends ServiceProvider
                     ->count(),
             ]);
         });
+        URL::forceScheme('https');
     }
 }
